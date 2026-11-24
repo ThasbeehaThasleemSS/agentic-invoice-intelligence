@@ -4,6 +4,12 @@ An enterprise-grade, stateful **Agentic Document Extraction & Reconciliation Sys
 
 Unlike naive single-prompt PDF extractors, this system enforces strict Pydantic data contracts, blocks hidden prompt injections, cross-checks extracted numbers against source text to prevent hallucinations, and executes **self-healing retry loops** whenever itemized math fails reconciliation.
 
+## Live Demo Walkthrough
+
+Watch the 56-second end-to-end walkthrough (Scanned PNG Vision OCR, Prompt-Injection Guardrail Block, SQLite Audit Trail & Benchmark Report):
+
+- **[Watch Demo Video on YouTube](https://youtu.be/n15OdBHf8uQ)**
+
 ---
 
 ## System Architecture
