@@ -1,0 +1,9 @@
+{
+  "total_invoices": 25,
+  "valid_invoices": 23,
+  "adversarial_invoices": 2,
+  "schema_and_math_compliance_pct": 100.0,
+  "self_healed_count": 0,
+  "adversarial_block_rate_pct": 100.0,
+  "average_latency_seconds": 3.71
+}
